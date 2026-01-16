@@ -1,0 +1,22 @@
+{
+  "name": "affine-exporter",
+  "version": "0.1.0",
+  "description": "A simple exporter to export blocksuite data to the current folder",
+  "type": "module",
+  "scripts": {
+    "export": "tsx index.ts"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.0",
+    "@types/node": "18.14.2",
+    "@types/yargs": "^17.0.22",
+    "affine-reader": "3.8.9-beta.0",
+    "asserts": "^4.0.2",
+    "cli-progress": "^3.12.0",
+    "esbuild": "^0.17.10",
+    "js-yaml": "^4.1.1",
+    "tsx": "^3.12.3",
+    "yargs": "^17.7.1"
+  },
+  "license": "MIT"
+}
